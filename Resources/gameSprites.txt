@@ -1,0 +1,5 @@
+# -> game boundaries, foreground and background both = brown
+1 -> game ground, foreground and background both = Green
+4 -> game Pipe, foreground and background both = Yellow
+? -> game collectable brick, background must be yellow and foreground must be white
+= -> game bricks, must be orange colored

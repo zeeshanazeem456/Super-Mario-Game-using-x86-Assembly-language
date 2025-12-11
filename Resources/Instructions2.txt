@@ -1,0 +1,18 @@
+||=======================================||
+||     INSTRUCTIONS (2/3)                ||
+||=======================================||
+||       OBJECTIVES                      ||
+|| -> Collect coins (+300)               ||
+|| -> Avoid enemies                      ||
+|| -> Reach flagpole                     ||
+|| -> Finish all levels                  ||
+||                                       ||
+||        POWER-UPS                      ||
+|| -> Mushroom = Super Mario             ||
+|| -> Fire F.  = Fire Mario              ||
+|| -> Magnet   = Pull coins              ||
+||                                       ||
+||=======================================||
+|| ENTER: Next Page                      ||
+|| ESC  : Back to Menu                   ||
+||=======================================||
